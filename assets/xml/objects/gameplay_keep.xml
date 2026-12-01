@@ -898,7 +898,7 @@
         <Texture Name="gWitheredLeafTex" OutName="withered_leaf" Format="rgba16" Width="16" Height="16" Offset="0x1A6B0" />
         <Texture Name="gameplay_keep_Tex_01A8B0" OutName="tex_01A8B0" Format="i8" Width="16" Height="32" Offset="0x1A8B0" />
         <Texture Name="gameplay_keep_Tex_01AAB0" OutName="tex_01AAB0" Format="i8" Width="16" Height="32" Offset="0x1AAB0" />
-        <DList Name="gameplay_keep_DL_01ACF0" Offset="0x1ACF0" />
+        <DList Name="gCandleFlameDL" Offset="0x1ACF0" />
 
         <!-- Human Elegy of Emptiness Shell -->
         <DList Name="gElegyShellHumanDL" Offset="0x1C430" /> <!-- Original name is "pls_zo_model" -->

@@ -1,17 +1,20 @@
 #ifndef Z_EN_LIGHT_H
 #define Z_EN_LIGHT_H
 
-#include "global.h"
+#include "z64actor.h"
+#include "z64light.h"
+#include "ultra64.h"
 
 struct EnLight;
 
-#define ENLIGHT_GET_1(thisx) ((thisx)->params & 1)
-#define ENLIGHT_GET_F(thisx) ((thisx)->params & 0xF)
-#define ENLIGHT_GET_800(thisx) ((thisx)->params & 0x800)
+#define ENLIGHT_GET_TYPE(thisx) ((thisx)->params & 0xF)
+#define ENLIGHT_IS_DRAWN_MIRRORED(thisx) ((thisx)->params & 1)
 #define ENLIGHT_SWITCH_FLAG(thisx) (((thisx)->params & 0x7F0) >> 4)
-#define ENLIGHT_GET_1000(thisx) ((thisx)->params & 0x1000)
-#define ENLIGHT_GET_2000(thisx) ((thisx)->params & 0x2000)
-#define ENLIGHT_GET_4000(thisx) ((thisx)->params & 0x4000)
+#define ENLIGHT_SWITCH_FLAG_TOGGLES_FLAME(thisx) ((thisx)->params & 0x800)
+#define ENLIGHT_SWITCH_FLAG_ON_LIGHTS_FLAME(thisx) ((thisx)->params & 0x1000)
+#define ENLIGHT_IS_FLAME_NOT_DRAWN(thisx) ((thisx)->params & 0x2000)
+#define ENLIGHT_IS_POINT_LIGHT_DISABLED(thisx) ((thisx)->params & 0x4000)
+#define ENLIGHT_IS_CANDLE_FLAME(thisx) ((thisx)->params < 0)
 
 typedef struct EnLight {
     /* 0x000 */ Actor actor;
